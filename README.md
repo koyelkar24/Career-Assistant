@@ -10,9 +10,7 @@ The backend is plain Python (standard-library HTTP server plus a handful of opti
 integrations). The frontend is pure HTML, CSS and JavaScript: no Node.js, no bundler, no build
 step. Everything runs on your computer, and the database is a single SQLite file next to the
 code.
-
 ---
-
 ## Table of contents
 
 - [Quick start](#quick-start)
